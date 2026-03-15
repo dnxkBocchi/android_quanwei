@@ -1,4 +1,4 @@
-package com.example.bocchi.data.geoquiz
+package com.example.bocchi.database.geoquiz
 
 import androidx.annotation.StringRes
 
